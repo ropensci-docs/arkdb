@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "d2072810a1611bad574a8fadf83ff45fff205210",
+    "author": "Carl Boettiger <cboettig@gmail.com>",
+    "time": "2026-12-03T16:58:28Z",
+    "files": 4,
+    "merge": false,
+    "message": "Prepare 0.0.20 for CRAN (#61)\n\nRemove stale CRAN-RELEASE, ignore CRAN-SUBMISSION, update cran-comments.md\nand the codemeta.json version."
+  },
+  "repo": "https://github.com/ropensci/arkdb",
+  "pkg": "arkdb",
+  "time": "2026-12-03T18:24:39Z"
+}
